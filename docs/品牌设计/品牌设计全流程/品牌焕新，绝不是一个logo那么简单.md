@@ -1,5 +1,7 @@
 # 品牌焕新，绝不是一个logo那么简单
 
+📎 附件：[JD Cloud & AI Rebranding Design Story.mp4](../../../attachments/JD%20Cloud%20&%20AI%20Rebranding%20Design%20Story.mp4)
+
 大家好，我是京东智联云！承载京东集团在人工智能、大数据、云计算、物联网等方面的业务实践和技术积淀，形成的全方位科技生态格局，提供多维解决方案，为客户创造价值的京东智联云。
 
 JD Cloud & AI Rebranding Design Story ，我们一起看看～

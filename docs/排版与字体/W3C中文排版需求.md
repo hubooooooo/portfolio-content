@@ -7,7 +7,7 @@
 
 ### Status of This Document
 
-This section describes the status of this document at the time of its publication. Other documents may supersede this document. A list of current W3C publications and the latest revision of this technical report can be found in the [W3C technical reports index](https://www.w3.org/TR/) at [https://www.w3.org/TR/](https://www.w3.org/TR/).
+*This section describes the status of this document at the time of its publication. Other documents may supersede this document. A list of current W3C publications and the latest revision of this technical report can be found in the *[*W3C technical reports index*](https://www.w3.org/TR/)* at *[*https://www.w3.org/TR/*](https://www.w3.org/TR/)*.*
 
 本文檔由W3C國際化興趣組下的[中文布局任務團](https://www.w3.org/International/groups/chinese-layout/)編寫而成，[W3C HTML5中文興趣組](https://www.w3.org/html/ig/zh/)為本文檔提供了審閱支持，[W3C國際化工作組](https://www.w3.org/International/core/)為文檔的編寫提供了諸多幫助。中文排版布局任務小組將與[W3C國際化工作組](https://www.w3.org/International/core/)聯合發布該文檔的工作草案，並邀請業界進行審閱。
 
@@ -334,7 +334,26 @@ This document is governed by the [1 March 2019 W3C Process Document](https://www
 
 26. 決定版心尺寸時，須先考量到印刷版面尺寸與留白後進行。一般而言，版心與印刷版面會呈相似形的設計。
 27. 傳統中文活字尺寸以「號」為單位，又分新舊兩種寸法。對應美制的「點」（point）如下：
-[嵌入表格](https://feishu.cn/sheets/shtcnMVEsf0kOAiE5pTWgqvhzI0_55XGMc)
+| 舊印刷字號 | 點數 |
+| --- | --- |
+| 初號 | 42pt |
+| 一號 | 27.5pt |
+| 二號 | 21pt |
+| 三號 | 15.75pt |
+| 四號 | 13.75pt |
+| 五號 | 10.5pt |
+| 六號 | 7.875pt |
+| 七號 | 5.25pt |
+| 新印刷字號 | 點數 |
+| --- | --- |
+| 新五號四行 | 36pt |
+| 新一號 | 24pt |
+| 新二號 | 18pt |
+| 新三號字 | 16pt |
+| 新四號 | 12pt |
+| 新五號 | 9pt |
+
+> [原飞书表格](https://feishu.cn/sheets/shtcnMVEsf0kOAiE5pTWgqvhzI0)
 
 一般內文主要使用五號字（10.5pt≒3.7mm），而報紙、雜誌則使用新五號字（9pt≒3.2mm），兩種皆常用。而一般內文字最小使用到六號字（7.875pt≒2.8mm），若小於此尺寸，由於漢字結構複雜，較難閱讀。
 28. 一行的行長應為文字尺寸的整數倍，各行的位置盡可能頭尾對齊。
@@ -976,7 +995,17 @@ Unicode編碼中有如U+FE41 PRESENTATION FORM FOR VERTICAL LEFT CORNER BRACKET�
 ### A. 中文標點符號表
 
 #### A.1 點號
-[嵌入表格](https://feishu.cn/sheets/shtcnMVEsf0kOAiE5pTWgqvhzI0_Zh1Jeb)
+| 名稱（繁） | 名稱（簡） | 字符 | Unicode | Unicode名稱 | 注 |
+| --- | --- | --- | --- | --- | --- |
+| 句號 | 句号 | 。 | 3002 | IDEOGRAPHIC FULL STOP |  |
+| ． | FF0E | FULLWIDTH FULL STOP |  |  |  |
+| 逗號 | 逗号 | ， | FF0C | FULLWIDTH COMMA |  |
+| 頓號 | 顿号 | 、 | 3001 | IDEOGRAPHIC COMMA |  |
+| 冒號 | 冒号 | ： | FF1A | FULLWIDTH COLON |  |
+| 分號 | 分号 | ； | FF1B | FULLWIDTH SEMICOLON |  |
+| 驚嘆號 | 叹号 | ！ | FF01 | FULLWIDTH EXCLAMATION MARK |  |
+
+> [原飞书表格](https://feishu.cn/sheets/shtcnMVEsf0kOAiE5pTWgqvhzI0)
 
 三個驚嘆號疊用時應佔二個漢字大小。
 
@@ -1002,22 +1031,26 @@ Unicode編碼中有如U+FE41 PRESENTATION FORM FOR VERTICAL LEFT CORNER BRACKET�
 137. 依照出現的狀況不同，也有允許點號出現於行首的案例，以繁體中文出版品為主。
 
 #### A.2 非夾注型標號
-[嵌入表格](https://feishu.cn/sheets/shtcnMVEsf0kOAiE5pTWgqvhzI0_qys28i)
+| 名稱（繁） | 名稱（簡） | 字符 | Unicode | Unicode名稱 | 注 |
+| --- | --- | --- | --- | --- | --- |
+| 破折號12 | 破折号12 | ⸺ | 2E3A | TWO-EM DASH |  |
+
+> [原飞书表格](https://feishu.cn/sheets/shtcnMVEsf0kOAiE5pTWgqvhzI0)
 
 佔二個漢字大小，呈一直線、中間不斷開。
 
 |
 | —— | 2014 | EM DASH |
-| 刪節號12 | 省略号12 | …… | 2026 | HORIZONTAL ELLIPSIS |
+| 刪節號*1*2 | 省略号*1*2 | …… | 2026 | HORIZONTAL ELLIPSIS |
 
 佔二個漢字大小，呈一点線、中間不斷開，應將省略點置於字面中央。
 
 |
-| 連接號234 | 连接号234 | ～ | FF5E | FULLWIDTH TILDE | |
+| 連接號*2*3*4 | 连接号*2*3*4 | ～ | FF5E | FULLWIDTH TILDE | |
 | - | 002D | HYPHEN-MINUS |
 | – | 2013 | EN DASH |
 | — | 2014 | EM DASH |
-| 間隔號34 | 间隔号34 | · | 00B7 | MIDDLE DOT |
+| 間隔號*3*4 | 间隔号*3*4 | · | 00B7 | MIDDLE DOT |
 
 佔一個漢字大小，可視情況改用半個漢字大小。
 
@@ -1028,7 +1061,7 @@ Unicode編碼中有如U+FE41 PRESENTATION FORM FOR VERTICAL LEFT CORNER BRACKET�
 來自大五碼。
 
 |
-| 分隔號34 | 分隔号34 | / | 002F | SOLIDUS |
+| 分隔號*3*4 | 分隔号*3*4 | / | 002F | SOLIDUS |
 
 主要用於簡體中文。
 
@@ -1045,7 +1078,11 @@ Unicode編碼中有如U+FE41 PRESENTATION FORM FOR VERTICAL LEFT CORNER BRACKET�
 141. 依照出現的狀況不同，也有允許連接號、間隔號及分隔號等標號出現於行首的案例，以繁體中文出版品為主。
 
 #### A.3 夾注符號
-[嵌入表格](https://feishu.cn/sheets/shtcnMVEsf0kOAiE5pTWgqvhzI0_UFpuVv)
+| 名稱（繁） | 名稱（簡） | 字符 | Unicode | Unicode名稱 | 注 |
+| --- | --- | --- | --- | --- | --- |
+| 引號 | 引号 | 「 | 300C | LEFT CORNER BRACKET |  |
+
+> [原飞书表格](https://feishu.cn/sheets/shtcnMVEsf0kOAiE5pTWgqvhzI0)
 
 主要用於繁體中文。
 
@@ -1082,15 +1119,79 @@ Unicode編碼中有如U+FE41 PRESENTATION FORM FOR VERTICAL LEFT CORNER BRACKET�
 143. 夾注符號通常成組出現，其前半部分為開始夾注符號，不得出現於行尾；後半部分為結束夾注符號，不得出現於行首。
 
 #### A.4 行間標號
-[嵌入表格](https://feishu.cn/sheets/shtcnMVEsf0kOAiE5pTWgqvhzI0_zpDn32)
+| 名稱（繁） | 名稱（簡） | 字符 | Unicode | Unicode名稱 |
+| --- | --- | --- | --- | --- |
+| 專名號 | 专名号 | ＿ | FF3F | LOW LINE |
+| 書名號甲式 | 书名号 | ﹏ | FE4F | WAVY LOW LINE |
+| 著重號 | 着重号 | ● | 25CF | BLACK CIRCLE |
+| • | 2022 | BULLET |  |  |
+
+> [原飞书表格](https://feishu.cn/sheets/shtcnMVEsf0kOAiE5pTWgqvhzI0)
 
 144. 行間標號於直排時，需順時針旋轉90°。
 
 #### A.5 標點符號全表
-[嵌入表格](https://feishu.cn/sheets/shtcnMVEsf0kOAiE5pTWgqvhzI0_Qfgtm5)
+| 字符 | Unicode | Unicode名稱 | 禁止出現於行首 | 禁止出現於行尾 | 不可分離 | 直排時右旋90° |
+| --- | --- | --- | --- | --- | --- | --- |
+| 。 | 3002 | IDEOGRAPHIC FULL STOP | ✓ |  |  |  |
+| ． | FF0E | FULLWIDTH FULL STOP | ✓ |  |  |  |
+| ， | FF0C | FULLWIDTH COMMA | ✓ |  |  |  |
+| 、 | 3001 | IDEOGRAPHIC COMMA | ✓ |  |  |  |
+| ： | FF1A | FULLWIDTH COLON | ✓ |  |  |  |
+| ； | FF1B | FULLWIDTH SEMICOLON | ✓ |  |  |  |
+| ！ | FF01 | FULLWIDTH EXCLAMATION MARK | ✓ |  |  |  |
+| ‼ | 203C | DOUBLE EXCLAMATION MARK | ✓ |  |  |  |
+| ？ | FF1F | FULLWIDTH QUESTION MARK | ✓ |  |  |  |
+| ⁇ | 2047 | DOUBLE QUESTION MARK | ✓ |  |  |  |
+| ⸺ | 2E3A | TWO-EM DASH |  |  | ✓ | ✓ |
+| —— | 2014 | EM DASH |  |  | ✓ | ✓ |
+| …… | 2026 | HORIZONTAL ELLIPSIS |  |  | ✓ | ✓ |
+| ～ | FF5E | FULLWIDTH TILDE | ✓ |  |  | ✓ |
+| - | 002D | HYPHEN-MINUS | ✓ |  |  | ✓ |
+| – | 2013 | EN DASH | ✓ |  |  | ✓ |
+| — | 2014 | EM DASH | ✓ |  |  | ✓ |
+| · | 00B7 | MIDDLE DOT | ✓ |  |  |  |
+| ・ | 30FB | KATAKANA MIDDLE DOT | ✓ |  |  |  |
+| ‧ | 2027 | HYPHENATION POINT | ✓ |  |  |  |
+| / | 002F | SOLIDUS | ✓ |  |  | ✓ |
+| ／ | FF0F | FULLWIDTH SOLIDUS | ✓ |  |  |  |
+| 「 | 300C | LEFT CORNER BRACKET |  | ✓ |  | ✓ |
+| 」 | 300D | RIGHT CORNER BRACKET | ✓ |  |  | ✓ |
+| 『 | 300E | LEFT WHITE CORNER BRACKET |  | ✓ |  | ✓ |
+| 』 | 300F | RIGHT WHITE CORNER BRACKET | ✓ |  |  | ✓ |
+| “ | 201C | LEFT DOUBLE QUOTATION MARK |  | ✓ |  | ✓ |
+| ” | 201D | RIGHT DOUBLE QUOTATION MARK | ✓ |  |  | ✓ |
+| ‘ | 2018 | LEFT SINGLE QUOTATION MARK |  | ✓ |  | ✓ |
+| ’ | 2019 | RIGHT SINGLE QUOTATION MARK | ✓ |  |  | ✓ |
+| （ | FF08 | FULLWIDTH LEFT PARENTHESIS |  | ✓ |  | ✓ |
+| ） | FF09 | FULLWIDTH RIGHT PARENTHESIS | ✓ |  |  | ✓ |
+| 《 | 300A | LEFT DOUBLE ANGLE BRACKET |  | ✓ |  | ✓ |
+| 》 | 300B | RIGHT DOUBLE ANGLE BRACKET | ✓ |  |  | ✓ |
+| 〈 | 3008 | LEFT ANGLE BRACKET |  | ✓ |  | ✓ |
+| 〉 | 3009 | RIGHT ANGLE BRACKET | ✓ |  |  | ✓ |
+| 【 | 3010 | LEFT BLACK LENTICULAR BRACKET |  | ✓ |  | ✓ |
+| 】 | 3011 | RIGHT BLACK LENTICULAR BRACKET | ✓ |  |  | ✓ |
+| 〖 | 3016 | LEFT WHITE LENTICULAR BRACKET |  | ✓ |  | ✓ |
+| 〗 | 3017 | RIGHT WHITE LENTICULAR BRACKET | ✓ |  |  | ✓ |
+| 〔 | 3014 | LEFT TORTOISE SHELL BRACKET |  | ✓ |  | ✓ |
+| 〕 | 3015 | RIGHT TORTOISE SHELL BRACKET | ✓ |  |  | ✓ |
+| ［ | FF3B | FULLWIDTH LEFT SQUARE BRACKET |  | ✓ |  | ✓ |
+| ］ | FF3D | FULLWIDTH RIGHT SQUARE BRACKET | ✓ |  |  | ✓ |
+| ｛ | FF5B | FULLWIDTH LEFT CURLY BRACKET |  | ✓ |  | ✓ |
+| ｝ | FF5D | FULLWIDTH RIGHT CURLY BRACKET | ✓ |  |  | ✓ |
+| ＿ | FF3F | LOW LINE |  |  |  | ✓ |
+| ﹏ | FE4F | WAVY LOW LINE |  |  |  | ✓ |
+| ● | 25CF | BLACK CIRCLE |  |  |  |  |
+| • | 2022 | BULLET |  |  |  |  |
+
+> [原飞书表格](https://feishu.cn/sheets/shtcnMVEsf0kOAiE5pTWgqvhzI0)
 
 ### B. 詞彙表
-[嵌入表格](https://feishu.cn/sheets/shtcnMVEsf0kOAiE5pTWgqvhzI0_4hHbhR)
+| 詞彙（繁） | 詞彙（簡） | 漢語拼音 | 英語 | 定義 |
+| --- | --- | --- | --- | --- |
+| 阿拉伯數字 | 阿拉伯数字 | Ālābó shùzì | European numerals/Arabic numerals/Hindu–Arabic numerals/European digits (in Unicode) |  |
+
+> [原飞书表格](https://feishu.cn/sheets/shtcnMVEsf0kOAiE5pTWgqvhzI0)
 
 印度-阿拉伯數字的統稱。 阿拉伯數字是西方語言或歐洲形式的印度-阿拉伯數字，以十進位為基礎，採用0、1、2、3、4、5、6、7、8、9共10個計數符號。 採取比特值法，高位在左，低位在右，從左往右書寫。
 

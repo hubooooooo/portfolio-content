@@ -94,3 +94,11 @@
 通过福格行为模型，我们解构了影响用户行为的要素：动机、能力和提示，知道了动机的波动性、能力高低与操作易用性的关系，以及提示的临门一脚作用力。并且知道了在设计中可以从提示、到能力再到动机逐一检查解决的步骤。
 
 落地案例
+[飞书文档](https://ezq9tz2vr1.feishu.cn/wiki/wikcn4Hx0YdFMfS3llfx3FCrBDb?from=from_copylink) 
+[飞书文档](https://ezq9tz2vr1.feishu.cn/wiki/wikcncgtUA6z24xB8ezs8OjfJcd?from=from_copylink)
+
+## 子页面目录
+
+- [电商设计思维（2） | Fogg福格行为模型对设计的启示](Fogg%E8%A1%8C%E4%B8%BA%E6%A8%A1%E5%9E%8B+%E8%90%BD%E5%9C%B0%E6%A1%88%E4%BE%8B/%E7%94%B5%E5%95%86%E8%AE%BE%E8%AE%A1%E6%80%9D%E7%BB%B4%EF%BC%882%EF%BC%89%20_%20Fogg%E7%A6%8F%E6%A0%BC%E8%A1%8C%E4%B8%BA%E6%A8%A1%E5%9E%8B%E5%AF%B9%E8%AE%BE%E8%AE%A1%E7%9A%84%E5%90%AF%E7%A4%BA.md)
+- [FOGG模型在秒杀会场中的应用研究](Fogg%E8%A1%8C%E4%B8%BA%E6%A8%A1%E5%9E%8B+%E8%90%BD%E5%9C%B0%E6%A1%88%E4%BE%8B/FOGG%E6%A8%A1%E5%9E%8B%E5%9C%A8%E7%A7%92%E6%9D%80%E4%BC%9A%E5%9C%BA%E4%B8%AD%E7%9A%84%E5%BA%94%E7%94%A8%E7%A0%94%E7%A9%B6.md)
+- [交互设计底层模型：Fogg行为模型](Fogg%E8%A1%8C%E4%B8%BA%E6%A8%A1%E5%9E%8B+%E8%90%BD%E5%9C%B0%E6%A1%88%E4%BE%8B/%E4%BA%A4%E4%BA%92%E8%AE%BE%E8%AE%A1%E5%BA%95%E5%B1%82%E6%A8%A1%E5%9E%8B%EF%BC%9AFogg%E8%A1%8C%E4%B8%BA%E6%A8%A1%E5%9E%8B.md)

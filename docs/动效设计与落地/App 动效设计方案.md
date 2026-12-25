@@ -103,7 +103,11 @@ Lottie 是Airbnb开源的一个面向Android、 iOS、React Native 、Web的动�
 [参考《After Effects》](http://airbnb.io/lottie/#/after-effects)。
 
 **2）、兼容性**
-[嵌入表格](https://feishu.cn/sheets/shtcnYyjZ0mVQOlanzj87Zw68bk_5StHmI)
+| Web | Android | iOS/MacOS | React Native |
+| --- | --- | --- | --- |
+| 调用Bodymovin提供的js库 — bodymovin.js。 | 支持API 16及以上。 | 支持iOS 8+和MacOS 10.10+。 | 要求Android支持库版本为26，即compileSdkVersion 26。 |
+
+> [原飞书表格](https://feishu.cn/sheets/shtcnYyjZ0mVQOlanzj87Zw68bk)
 
 **3.1.2 、非交互类动画设计交付**
 非交互类动画设计交付需要交付技术，直接能使用的产物，比如lottie的json，gif动画等。

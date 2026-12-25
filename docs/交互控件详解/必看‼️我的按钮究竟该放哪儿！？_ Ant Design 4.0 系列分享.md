@@ -132,6 +132,7 @@ Jacob Nielsen 首先提出该模式后并提供了眼球追踪研究结果，关
 ![图片](../../media/boxcniSN0wnb3vZVR4ObIUGbvtg.jpg)
 - **Ant Design 4.0 设计体系进阶！**设计资产不断丰富，设计工具层出不穷，来[新版官网](https://link.zhihu.com/?target=http%3A//ant.design/)看看吧 ^_^
 - 欢迎到 [知乎问答](https://www.zhihu.com/question/33629737?q=%E5%A6%82%E4%BD%95%E8%AF%84%E4%BB%B7%20Ant%20Design) 与我们互动。
+---
 ### 参考
 [Buttons -- Material Design](https://link.zhihu.com/?target=https%3A//material.io/components/buttons/%23usage)
 [Push button -- MacOS](https://link.zhihu.com/?target=https%3A//developer.apple.com/design/human-interface-guidelines/macos/buttons/push-buttons/)

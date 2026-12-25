@@ -80,24 +80,24 @@ Web 动画一般分为 [**逐帧动画**](https://baike.baidu.com/item/%E9%80%90
 
 显然，对于取参操作来说，逐帧动画比补间动画的工作量要大得多，但两者操作一致。所以下面以 [补间动画 Apple](https://aotu.io/notes/2018/03/06/ae2web/#apple) 为例：
 
-打开 apple.aep 文件，AE 界面如下：
+打开 `apple.aep` 文件，AE 界面如下：
 
 ![图片](../../media/boxcn3nhRSmZUM8IcK9H1NgYSKe.png)
 
 AE 界面
 
-点击『信息模块』预览面板的播放按钮或拖动『时间轴模块』的 标记3 即可预览动画。
+点击『信息模块』预览面板的播放按钮或拖动『时间轴模块』的 `标记3` 即可预览动画。
 
 根据 CSS3 animation 属性，我们需要获取以下信息：
 
-12. 动画持续时间 animation-duration
-13. 关键帧之间的缓动函数 animation-timing-function
-14. 动画延时时间 animation-delay
+12. 动画持续时间 `animation-duration`
+13. 关键帧之间的缓动函数 `animation-timing-function`
+14. 动画延时时间 `animation-delay`
 
 为了方便阐述，我们选取整个 Apple 动画中一个小圆圈（共 60 个）为代表，其余元素同理。
-另外，由于该动画是**一次性**的，无需设置/获取动画的重复次数（animation-iteration-count）、运动方向（animation-direction）。
+另外，由于该动画是**一次性**的，无需设置/获取动画的重复次数（`animation-iteration-count`）、运动方向（`animation-direction`）。
 
-现在我们把目光投向『图层、运动模块』的 标记1：
+现在我们把目光投向『图层、运动模块』的 `标记1`：
 
 ![图片](../../media/boxcnkjeZL6eAAov0aRpfbLzVxc.png)
 
@@ -105,7 +105,7 @@ AE 界面
 
 由上图可得，FPS 为 12，即 1 秒 12 帧， 1 帧 0.0833 秒。
 
-由上面 [Apple 动画](https://aotu.io/notes/2018/03/06/ae2web/#apple) 可看出，每个圆的延时时间（animation-delay）、缓动函数（animation-timing-function）和持续时间（animation-duration）均不相同。换句话说，每个圈都是一个独立的补间动画，所有元素组合起来才是一个完整的补间动画。
+由上面 [Apple 动画](https://aotu.io/notes/2018/03/06/ae2web/#apple) 可看出，每个圆的延时时间（`animation-delay`）、缓动函数（`animation-timing-function`）和持续时间（`animation-duration`）均不相同。换句话说，每个圈都是一个独立的补间动画，所有元素组合起来才是一个完整的补间动画。
 
 双击『标记 2』，进入编组以查看每个圆的信息。
 
@@ -113,9 +113,9 @@ AE 界面
 
 子元素——圆
 
-在『查看器』或『图层、运动模块』任意选中一个圆，展开其 变换 属性并单击 位置（标记1），即可显示右侧的元素运动路径（标记2）。同时这也反映了属性的变化速率（即缓动函数（animation-timing-function），这方面会在后面详解。
+在『查看器』或『图层、运动模块』任意选中一个圆，展开其 `变换` 属性并单击 `位置`（标记1），即可显示右侧的元素运动路径（标记2）。同时这也反映了属性的变化速率（即缓动函数（`animation-timing-function`），这方面会在后面详解。
 
-位置 前面的时钟图标为蓝色时，代表有过渡动画。
+`位置` 前面的时钟图标为蓝色时，代表有过渡动画。
 
 ![图片](../../media/boxcnwfmJ3d26DSbIAxPjYEbFof.png)
 
@@ -127,7 +127,7 @@ AE 界面
 16. 只有 Y 轴上发生位移运动（绿线），X 轴上则是静止状态（红线）
 17. 延时时间为 1 帧
 18. 中间停留时间（第2、3 关键帧之间）为 1 帧
-19. 过渡时间为 42 帧（3 12 + 7 - 1）。*注意要减去延时时间（1），因为 02:03 包含了它。下同。__
+19. 过渡时间为 42 帧（3 *12 + 7 - 1）。**注意要减去延时时间（1），因为 `02:03` 包含了它。下同。__
 
 因此，我们基于 CSS3 animation 实现该元素的补间动画：
 
@@ -137,23 +137,23 @@ AE 界面
 
 假设没有动画演示和动效稿，**仅凭借着个人感觉**，编码完成一个由 60 多个元素组成的动画，简直难于上青天（对于笔者来说）。
 
-###### 也许你对 animation-timing-function 存在误解
+###### 也许你对 `animation-timing-function` 存在误解
 
 细心的读者可能发现：如果第 1、2 帧和第 3、4 帧的缓动函数不相同时，该怎么办？
 
-首先部分人可能对 animation-timing-function 存在误解：它是作用于整个 @keyframes 规则的。❌
+首先部分人可能对 `animation-timing-function` 存在误解：它是作用于整个 `@keyframes` 规则的。❌
 
 ![图片](../../media/boxcn82DbsJ9rNceHFBsNazHgRh.png)
 
-其实缓动函数是作用于 @keyframes 规则内的关键帧。若未为关键帧指定 animation-timing-function，则会从其元素取得 animation-timing-function。
+其实缓动函数是作用于 `@keyframes` 规则内的关键帧。若未为关键帧指定 `animation-timing-function`，则会从其元素取得 `animation-timing-function`。
 
-更严格地说，缓动函数是应用在**属性**上，从定义该属性的关键帧到下一个指定同样属性的关键帧。若后续无指定该属性的关键帧则到动画结束。因此，在 100% 或 to 关键帧上指定 animation-timing-function 是无用的。
+更严格地说，缓动函数是应用在**属性**上，从定义该属性的关键帧到下一个指定同样属性的关键帧。若后续无指定该属性的关键帧则到动画结束。因此，在 `100%` 或 `to` 关键帧上指定 `animation-timing-function` 是无用的。
 
 举个例子：
 
-在 0% 关键帧中指定的 animation-timing-function: linear 是对 transform 和 opacity 属性有效。但因为 50% 关键帧未指定 transform 属性，所以 animation-timing-function: linear 对它生效至有指定 transform 属性的关键帧，即 **100%**。
+在 0% 关键帧中指定的 `animation-timing-function: linear` 是对 `transform` 和 `opacity` 属性有效。但因为 50% 关键帧未指定 `transform` 属性，所以 `animation-timing-function: linear` 对它生效至有指定 `transform` 属性的关键帧，即 **100%**。
 
-另外，由于 50% 关键帧未指定 animation-timing-function，所以它会使用 .box 元素上指定的 ease 缓动函数。
+另外，由于 50% 关键帧未指定 `animation-timing-function`，所以它会使用 `.box` 元素上指定的 `ease` 缓动函数。
 
 总上所述，可在关键帧上指定不同的缓动函数，以满足关键帧间属性的不同变化速率。
 
@@ -163,7 +163,7 @@ AE 界面
 
 ![图片](../../media/boxcnlJXuYALobd8nxoUuUcZvVh.png)
 
-显然浏览器**预定义**的关键字无法表示该类型的缓动函数，但浏览器提供了强大的 cubic-bezier() 方法。翻译过来就是**三次贝塞尔曲线**。因此，我们可以通过该方法自定义缓动函数。
+显然浏览器**预定义**的关键字无法表示该类型的缓动函数，但浏览器提供了强大的 `cubic-bezier()` 方法。翻译过来就是**三次贝塞尔曲线**。因此，我们可以通过该方法自定义缓动函数。
 
 想了解贝塞尔曲线的更多知识，可阅读 [《贝塞尔曲线扫盲》](http://www.html-js.com/article/1628)。
 
@@ -181,13 +181,13 @@ AE：
 
 AE 属性变化是有方向的
 
-对应 CSS3 animation-timing-function：
+对应 CSS3 `animation-timing-function`：
 
 ![图片](../../media/boxcnTSG5Uobs3T5lKKNSOQmUFr.png)
 
 动画进度永远是向前的
 
-如上面二图所示，下图是上图的速率变化（缓动函数）。理清 AE 与 CSS3 animation 的对应关系后，剩下的问题就是：如何通过 cubic-bezier() 表示图中的 CurveA与 CurveB。
+如上面二图所示，下图是上图的速率变化（缓动函数）。理清 AE 与 CSS3 animation 的对应关系后，剩下的问题就是：如何通过 `cubic-bezier()` 表示图中的 `CurveA`与 `CurveB`。
 
 也许有工具可从 AE 直接导出（欢迎读者们提供链接），但本文为了简单起见，推荐使用 [Ceasar](http://matthewlein.com/ceaser/) 或 [Cubic-Bezier.com](http://cubic-bezier.com/)这类可视化工具直接模拟生成。
 

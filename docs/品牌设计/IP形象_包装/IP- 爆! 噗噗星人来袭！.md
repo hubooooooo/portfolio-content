@@ -327,7 +327,7 @@ We hope that each of these four unique new characters'characteristics can be imp
 
 ![图片](../../../media/boxcnejYjdUmuka1UvS7hPb6wlc.gif)
 
-********如何下载表情包********
+***********如何下载表情包***********
 
 长按识别二维码即可下载
 
@@ -349,7 +349,7 @@ Despite that Tencent already has so many IPs, we added this new trendy IP brand 
 
 ![图片](../../../media/boxcnG2HtFz2tf0evE8xDipbvie.png)
 
-********PUPU 生日福利********
+***********PUPU 生日福利***********
 
 PUPU 生日怎么能没福利！！！我们将从参与抽奖的鹅粉中抽出**四位**，分别送一只 PUPU Plus ！（四只是不同颜色的哦）
 

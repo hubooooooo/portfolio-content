@@ -5,6 +5,7 @@
 **   前言      **
 SVG格式图标在软件界面中有广泛应用，它与生俱来的矢量属性，使其在高分辨率屏幕上的表现非常完美。SVG是一个基于XML标记语言的开放网络标准格式，拥有跨设备多平台的兼容效果。前面我们有分享过一篇关于WPS图标的文章《[探索WPS 3000个图标设计背后的故事](http://mp.weixin.qq.com/s?__biz=MzI5NTYyOTUwMw==&mid=2247484279&idx=1&sn=dfa73c4352579505dbbf33931902fbd1&chksm=ec51e4a7db266db1f15d879c05bdc47aa025b621f8c0f0c56efdb53a2cdaff73069c823ef503&scene=21#wechat_redirect)》，得到了很多网友的积极反馈。相信界面设计的小伙伴们都很熟悉SVG格式了，这次，我有一个棒的想法想分享给大家：利用SVG图标套色，来完成不同界面的适配。
 
+---
 **   什么是SVG图标套色？     **
 图标套色的简单来说就是利用SVG格式的文本属性，使用XML格式标准，在SVG文档中增加CSS样式，通过修改CSS样式属性，精准控制SVG格式图标颜色，通过修改透明度控制图形显示与否，从而变换图标的风格外观。
 ![图片](../../media/boxcnGxEsIrIqOyv2D9hUmDqJUb.png)
@@ -21,6 +22,7 @@ SVG格式图标在软件界面中有广泛应用，它与生俱来的矢量属�
 ![图片](../../media/boxcnszLzDMyHjVNPgOfDrMawMf.gif)
 ▲ 通过修改映射配置，可以得到不同颜色的图标
 
+---
 **   套色方法      **
 我们先看看图标套色之后的效果：
 ![图片](../../media/boxcnFmfo2PhDx1bJBBfCR4U7ub.gif)
@@ -61,6 +63,7 @@ SVG格式图标默认是没有CSS样式，需要手动将CSS内部样式添加�
 
 完成了以上五个步骤，通过修改软件中的映射机制配置文件，就可以改变图标风格。
 
+---
 **   应用案例      **
 了解了步骤方法，我们以WPS为例来讲解图标套色在实际案例中的应用：
 
@@ -79,6 +82,7 @@ SVG格式图标默认是没有CSS样式，需要手动将CSS内部样式添加�
 ![图片](../../media/boxcnrlZDq5KGeao0GuPintXFjy.gif)
 ▲ 深浅色模式下图标的变换效果
 
+---
 **   总结      **
 通过以上的案例不难发现，SVG图标套色技术的价值，主要有以下几个方面：
 ![图片](../../media/boxcn0tFMKFTvAHfjC8haSDW1vV.png)

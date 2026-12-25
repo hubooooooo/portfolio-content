@@ -9,9 +9,11 @@
 ![图片](../../../media/boxcn2BwSKMpX83qorS3Nzxslnc.png)
 
 ![图片](../../../media/boxcnwPvxeAkmpL0i7wo876o3sg.png)
+📎 附件：**cfpezcrmnihtp2vyxqv_282577625725___hd.mp4**（原飞书文档受导出权限限制，请前往 [原飞书文档](https://ezq9tz2vr1.feishu.cn/wiki/wikcnqtc8LKMt7Gkp1MpIWarOXf) 查看）
 
 ![图片](../../../media/boxcn2nOsvWFPfoauoaYwOmiO5g.png)
 ![图片](../../../media/boxcnLxoWwiRmVJAxTdFqFCS0Jh.png)
+📎 附件：[wczl9td9m2aqx9krmip_282576305100___hd.mp4](../../../attachments/wczl9td9m2aqx9krmip_282576305100___hd.mp4)
 
 ![图片](../../../media/boxcnWz5dee5VzZ0LVuda3Tsgxc.gif)
 ![图片](../../../media/boxcn57wvyATd5zLw5LNZJLntih.gif)
